@@ -67,12 +67,12 @@ Se puede
         password: contraseña que utilizara el usuario para acceder; tipo string
 
 # Matriz de permisos
-        Acción	user	organizer	admin
-Consultar eventos publicados	✅	✅	✅
-Crear eventos	❌	✅	✅
-Modificar/cancelar eventos propios	❌	✅	✅
-Modificar cualquier evento	❌	❌	✅
-Ver todos los usuarios	❌	❌	✅
+        Acción,user,organizer,admin
+Consultar eventos publicados,✅,✅,✅
+Crear eventos,❌,✅,✅
+Modificar/cancelar eventos propios,❌,✅,✅
+Modificar cualquier evento,❌,❌,✅
+Ver todos los usuarios,❌,❌,✅
 
 # Prueba de Usuarios
 
